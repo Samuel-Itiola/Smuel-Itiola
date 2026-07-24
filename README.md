@@ -47,6 +47,7 @@ Currently building cloud-native projects that showcase **real-world DevOps pract
 
 **Certifications**
 
+![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified_Cloud_Practitioner-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
 ![CompTIA Network+](https://img.shields.io/badge/CompTIA_Network%2B-C8102E?style=flat-square)
 
 ---
