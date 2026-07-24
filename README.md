@@ -1,1 +1,62 @@
-y2loKSAKCvCfmoAgKipDbG91ZCAmIERldk9wcyBFbmdpbmVlciB8IEFXUyB8IEdDUCB8IFRlcnJhZm9ybSB8IEt1YmVybmV0ZXMgfCBDSS9DRCoqCgpJIGRlc2lnbiBhbmQgYXV0b21hdGUgKipzY2FsYWJsZSwgcHJvZHVjdGlvbi1ncmFkZSBpbmZyYXN0cnVjdHVyZSoqIHdpdGggYSBmb2N1cyBvbiAqKnJlbGlhYmlsaXR5LCBvYnNlcnZhYmlsaXR5LCBhbmQgY2xlYW4gYXV0b21hdGlvbioqLgpDdXJyZW50bHkgYnVpbGRpbmcgY2xvdWQtbmF0aXZlIHByb2plY3RzIHRoYXQgc2hvd2Nhc2UgKipyZWFsLXdvcmxkIERldk9wcyBwcmFjdGljZXMqKiBhbmQgKiplbmQtdG8tZW5kIGRlbGl2ZXJ5IHBpcGVsaW5lcyoqIGFjcm9zcyBBV1MgYW5kIEdDUC4KCi0tLQoKIyMg8J+UpyBUZWNoIFRvb2xib3gKCiFbQVdTXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0FXUy0yMzJGM0U/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWFtYXpvbmF3cyZsb2dvQ29sb3I9RkY5OTAwKQohW0dDUF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9HQ1AtNDI4NUY0P3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1nb29nbGVjbG91ZCZsb2dvQ29sb3I9d2hpdGUpCiFbVGVycmFmb3JtXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1RlcnJhZm9ybS04NDRGQkE/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPXRlcnJhZm9ybSZsb2dvQ29sb3I9d2hpdGUpCiFbS3ViZXJuZXRlc10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9LdWJlcm5ldGVzLTMyNkNFNT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289a3ViZXJuZXRlcyZsb2dvQ29sb3I9d2hpdGUpCiFbRG9ja2VyXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0RvY2tlci0yNDk2RUQ/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWRvY2tlciZsb2dvQ29sb3I9d2hpdGUpCgohW0Fuc2libGVdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvQW5zaWJsZS1FRTAwMDA/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWFuc2libGUmbG9nb0NvbG9yPXdoaXRlKQohW0plbmtpbnNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvSmVua2lucy1EMjQ5Mzk/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWplbmtpbnMmbG9nb0NvbG9yPXdoaXRlKQohW0dpdEh1YiBBY3Rpb25zXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0dpdEh1Yl9BY3Rpb25zLTIwODhGRj9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289Z2l0aHViYWN0aW9ucyZsb2dvQ29sb3I9d2hpdGUpCiFbUHJvbWV0aGV1c10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9Qcm9tZXRoZXVzLUU2NTIyQz9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289cHJvbWV0aGV1cyZsb2dvQ29sb3I9d2hpdGUpCiFbR3JhZmFuYV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9HcmFmYW5hLUY0NjgwMD9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289Z3JhZmFuYSZsb2dvQ29sb3I9d2hpdGUpCgohW1B5dGhvbl0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9QeXRob24tMzc3NkFCP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1weXRob24mbG9nb0NvbG9yPXdoaXRlKQohW0Jhc2hdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvQmFzaC00RUFBMjU/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWdudWJhc2gmbG9nb0NvbG9yPXdoaXRlKQohW0xpbnV4XShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0xpbnV4LUZDQzYyND9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289bGludXgmbG9nb0NvbG9yPWJsYWNrKQohW05naW54XShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL05naW54LTAwOTYzOT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289bmdpbngmbG9nb0NvbG9yPXdoaXRlKQohW1B1bHVtaV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9QdWx1bWktOEEzMzkxP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1wdWx1bWkmbG9nb0NvbG9yPXdoaXRlKQoKLS0tCgojIyDwn5OMIEZlYXR1cmVkIFByb2plY3RzCnwgUHJvamVjdCB8IERlc2NyaXB0aW9uIHwKfC0tLXwtLS18CnwgW3RlcnJhZm9ybS1hd3MtM3RpZXItaW5mcmFdKGh0dHBzOi8vZ2l0aHViLmNvbS9TYW11ZWwtSXRpb2xhL3RlcnJhZm9ybS1hd3MtM3RpZXItaW5mcmEpIHwgVGVycmFmb3JtLXByb3Zpc2lvbmVkIDMtdGllciBBV1MgYXJjaGl0ZWN0dXJlIHwKfCBbdGVycmFmb3JtLWF3cy1jaS1jZF0oaHR0cHM6Ly9naXRodWIuY29tL1NhbXVlbC1JdGlvbGEvdGVycmFmb3JtLWF3cy1jaS1jZCkgfCBDb21wbGV0ZSBDSS9DRCBwaXBlbGluZSBmb3IgQVdTIGluZnJhIHdpdGggVGVycmFmb3JtIHwKfCBbdGVycmFmb3JtLWdrZS1jaS1jZF0oaHR0cHM6Ly9naXRodWIuY29tL1NhbXVlbC1JdGlvbGEvdGVycmFmb3JtLWdrZS1jaS1jZCkgfCBDSS9DRCBwaXBlbGluZSBwcm92aXNpb25pbmcgYW5kIGRlcGxveWluZyB0byBHS0UgdmlhIFRlcnJhZm9ybSB8CnwgW2RlcGxveS1ub2RlanMtZ2tlXShodHRwczovL2dpdGh1Yi5jb20vU2FtdWVsLUl0aW9sYS9kZXBsb3ktbm9kZWpzLWdrZSkgfCBOb2RlLmpzIGFwcCBkZXBsb3ltZW50IHBpcGVsaW5lIHRvIEdvb2dsZSBLdWJlcm5ldGVzIEVuZ2luZSB8CnwgW3JlYWN0LWdrZS1wdWx1bWldKGh0dHBzOi8vZ2l0aHViLmNvbS9TYW11ZWwtSXRpb2xhL3JlYWN0LWdrZS1wdWx1bWkpIHwgUmVhY3QgYXBwIGRlcGxveWVkIHRvIEdLRSB1c2luZyBQdWx1bWkgKElhQyBpbiBjb2RlKSB8CnwgW2RvY2tlci1jb21wb3NlLWF3cy1iZWFuc3RhbGtdKGh0dHBzOi8vZ2l0aHViLmNvbS9TYW11ZWwtSXRpb2xhL2RvY2tlci1jb21wb3NlLWF3cy1iZWFuc3RhbGspIHwgRG9ja2VyIENvbXBvc2UgQ0kvQ0QgZGVwbG95bWVudCB0byBBV1MgRWxhc3RpYyBCZWFuc3RhbGsgfAp8IFtzdGF0aWMtc2l0ZS1jaWNkXShodHRwczovL2dpdGh1Yi5jb20vU2FtdWVsLUl0aW9sYS9zdGF0aWMtc2l0ZS1jaWNkLikgfCBTdGF0aWMgc2l0ZSBvbiBTMyArIENsb3VkRnJvbnQgd2l0aCBIVFRQUywgUm91dGUgNTMsIGFuZCBDb2RlUGlwZWxpbmUvQ29kZUJ1aWxkIENJL0NEIHwKfCBbYW5zaWJsZS1jb25maWctbWFuYWdlbWVudF0oaHR0cHM6Ly9naXRodWIuY29tL1NhbXVlbC1JdGlvbGEvYW5zaWJsZS1jb25maWctbWFuYWdlbWVudCkgfCBBbnNpYmxlIHBsYXlib29rIGZvciBhdXRvbWF0ZWQgTGludXggc2V0dXAsIE5naW54IGNvbmZpZywgU1NIIGtleSBtYW5hZ2VtZW50IHwKfCBbbmV4dHdvcmstcmFnLWFwaV0oaHR0cHM6Ly9naXRodWIuY29tL1NhbXVlbC1JdGlvbGEvbmV4dHdvcmstcmFnLWFwaSkgfCBSQUcgQVBJIHdpdGggYSBDSS9DRCBwaXBlbGluZSB8CnwgW3RlcnJhZm9ybS1kby1kcm9wbGV0XShodHRwczovL2dpdGh1Yi5jb20vU2FtdWVsLUl0aW9sYS90ZXJyYWZvcm0tZG8tZHJvcGxldCkgfCBUZXJyYWZvcm0tcHJvdmlzaW9uZWQgRGlnaXRhbE9jZWFuIERyb3BsZXQgd2l0aCBTU0ggYWNjZXNzIHwKfCBbbmV0ZGF0YS1tb25pdG9yaW5nLXNldHVwXShodHRwczovL2dpdGh1Yi5jb20vU2FtdWVsLUl0aW9sYS9uZXRkYXRhLW1vbml0b3Jpbmctc2V0dXApIHwgUmVhbC10aW1lIHN5c3RlbSBtb25pdG9yaW5nIHNldHVwIHdpdGggTmV0ZGF0YSwgZGFzaGJvYXJkcywgYW5kIGFsZXJ0cyB8CnwgW2dpdGh1Yi1hY3Rpb25zLWRlcGxveW1lbnQtd29ya2Zsb3ddKGh0dHBzOi8vZ2l0aHViLmNvbS9TYW11ZWwtSXRpb2xhL2dpdGh1Yi1hY3Rpb25zLWRlcGxveW1lbnQtd29ya2Zsb3cpIHwgR2l0SHViIEFjdGlvbnMgd29ya2Zsb3cgZm9yIENJL0NEIHRvIEdpdEh1YiBQYWdlcyB8CgotLS0KCiMjIPCfk4ogR2l0SHViIFN0YXRzCgohW1NhbXVlbCdzIEdpdEh1YiBzdGF0c10oaHR0cHM6Ly9naXRodWItcmVhZG1lLXN0YXRzLnZlcmNlbC5hcHAvYXBpP3VzZXJuYW1lPVNhbXVlbC1JdGlvbGEmc2hvd19pY29ucz10cnVlJnRoZW1lPXRva3lvbmlnaHQpCiFbR2l0SHViIFN0cmVha10oaHR0cHM6Ly9naXRodWItcmVhZG1lLXN0cmVhay1zdGF0cy5oZXJva3VhcHAuY29tLz91c2VyPVNhbXVlbC1JdGlvbGEmdGhlbWU9dG9reW9uaWdodCkKIVtUb3AgTGFuZ3VhZ2VzXShodHRwczovL2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGkvdG9wLWxhbmdzLz91c2VybmFtZT1TYW11ZWwtSXRpb2xhJmxheW91dD1jb21wYWN0JnRoZW1lPXRva3lvbmlnaHQpCgotLS0KCiMjIPCfk6sgTGV0J3MgQ29ubmVjdApPcGVuIHRvIENsb3VkL0Rldk9wcyByb2xlcyBhbmQgY29sbGFib3JhdGlvbiBvbiBpbmZyYXN0cnVjdHVyZSBhdXRvbWF0aW9uIHByb2plY3RzLgoKLSDwn5K8IExpbmtlZEluOiBbbGlua2VkaW4uY29tL2luL3NhbXVlbC1pdGlvbGEtODg1YjIwNWJdKGh0dHBzOi8vd3d3LmxpbmtlZGluLmNvbS9pbi9zYW11ZWwtaXRpb2xhLTg4NWIyMDViLykKLSDwn5OnIEVtYWlsOiBbQ29udGFjdEBzYW11ZWxpdGlvbGEuY29tXShtYWlsdG86Q29udGFjdEBzYW11ZWxpdGlvbGEuY29tKQo=
+# Hi there, I'm Samuel 👋
+
+🚀 **Cloud & DevOps Engineer | AWS | GCP | Terraform | Kubernetes | CI/CD**
+
+I design and automate **scalable, production-grade infrastructure** with a focus on **reliability, observability, and clean automation**.
+Currently building cloud-native projects that showcase **real-world DevOps practices** and **end-to-end delivery pipelines** across AWS and GCP.
+
+---
+
+## 🔧 Tech Toolbox
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+| Project | Description |
+|---|---|
+| [terraform-aws-3tier-infra](https://github.com/Samuel-Itiola/terraform-aws-3tier-infra) | Terraform-provisioned 3-tier AWS architecture |
+| [terraform-aws-ci-cd](https://github.com/Samuel-Itiola/terraform-aws-ci-cd) | Complete CI/CD pipeline for AWS infra with Terraform |
+| [terraform-gke-ci-cd](https://github.com/Samuel-Itiola/terraform-gke-ci-cd) | CI/CD pipeline provisioning and deploying to GKE via Terraform |
+| [deploy-nodejs-gke](https://github.com/Samuel-Itiola/deploy-nodejs-gke) | Node.js app deployment pipeline to Google Kubernetes Engine |
+| [react-gke-pulumi](https://github.com/Samuel-Itiola/react-gke-pulumi) | React app deployed to GKE using Pulumi (IaC in code) |
+| [docker-compose-aws-beanstalk](https://github.com/Samuel-Itiola/docker-compose-aws-beanstalk) | Docker Compose CI/CD deployment to AWS Elastic Beanstalk |
+| [static-site-cicd](https://github.com/Samuel-Itiola/static-site-cicd.) | Static site on S3 + CloudFront with HTTPS, Route 53, and CodePipeline/CodeBuild CI/CD |
+| [ansible-config-management](https://github.com/Samuel-Itiola/ansible-config-management) | Ansible playbook for automated Linux setup, Nginx config, SSH key management |
+| [nextwork-rag-api](https://github.com/Samuel-Itiola/nextwork-rag-api) | RAG API with a CI/CD pipeline |
+| [terraform-do-droplet](https://github.com/Samuel-Itiola/terraform-do-droplet) | Terraform-provisioned DigitalOcean Droplet with SSH access |
+| [netdata-monitoring-setup](https://github.com/Samuel-Itiola/netdata-monitoring-setup) | Real-time system monitoring setup with Netdata, dashboards, and alerts |
+| [github-actions-deployment-workflow](https://github.com/Samuel-Itiola/github-actions-deployment-workflow) | GitHub Actions workflow for CI/CD to GitHub Pages |
+
+---
+
+## 📊 GitHub Stats
+
+![Samuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Samuel-Itiola&show_icons=true&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Samuel-Itiola&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Samuel-Itiola&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Let's Connect
+Open to Cloud/DevOps roles and collaboration on infrastructure automation projects.
+
+- 💼 LinkedIn: [linkedin.com/in/samuel-itiola-885b205b](https://www.linkedin.com/in/samuel-itiola-885b205b/)
+- 📧 Email: [Contact@samuelitiola.com](mailto:Contact@samuelitiola.com)
