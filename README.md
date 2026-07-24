@@ -52,6 +52,19 @@ Currently building cloud-native projects that showcase **real-world DevOps pract
 
 ---
 
+## 🎓 Education
+
+- **Diploma, Software Engineering (Cloud Engineering major)** — AltSchool Africa, 2025
+- **DevOps Program** — Global Dev Experts, 2024
+
+## 📚 Currently Learning / Completed Courses
+
+- AWS Solutions Architect – Associate (course by Stephen Maarek)
+- Terraform: Zero to Hero (Imran Teli)
+- Linux (KodeKloud)
+
+---
+
 ## 📌 Featured Projects
 | Project | Description |
 |---|---|
@@ -72,9 +85,12 @@ Currently building cloud-native projects that showcase **real-world DevOps pract
 
 ## 📊 GitHub Stats
 
-![Samuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Samuel-Itiola&show_icons=true&theme=tokyonight)
+![Samuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Samuel-Itiola&show_icons=true&theme=tokyonight&cache_seconds=86400)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Samuel-Itiola&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Samuel-Itiola&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Samuel-Itiola&layout=compact&theme=tokyonight&cache_seconds=86400)
+
+<!--START_SECTION:snake-->
+<!--END_SECTION:snake-->
 
 ---
 
